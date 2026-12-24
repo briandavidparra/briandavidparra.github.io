@@ -17,16 +17,57 @@ I hold Google certifications in **Google Analytics** and **Campaign Manager 360*
 
 ## Portfolio
 
-The following six areas outline the case studies I plan to publish.
+A selection of marketing projects demonstrating my experience
+in performance marketing, data analytics, audience segmentation,
+and digital strategy.
 
-| Focus area | Business question | Planned work sample |
-| --- | --- | --- |
-| Marketing Performance Reporting | What drove the change in cost per lead this month? | Monthly report comparing spend, clicks, and conversions by channel |
-| Paid Media Optimization | Which campaigns should receive more budget? | Budget allocation proposal based on CPL and ROAS |
-| Marketing Analytics & Data Visualization | Where do visitors leave the conversion funnel? | Looker Studio dashboard showing GA4 events by device and traffic source |
-| B2B Lead Generation | Which sources bring in leads that progress to sales opportunities? | Funnel analysis comparing qualification rates by source |
-| Digital Marketing Strategy | Which audience should a new campaign target first? | Media plan connecting audience research, messaging, and budget |
-| Digital Measurement & Ad Operations | How should we track a lead across channels? | Measurement plan mapping GA4 events to Campaign Manager 360 Floodlight activities |
+## Featured Projects
+
+### 01. Money Expo México 2024 — Visitor Profile Analysis
+
+**Marketing Analytics · Audience Segmentation · Business Intelligence**
+
+Independent consulting project focused on analyzing visitor profiles
+across three registration segments to support strategic planning
+for future financial industry exhibitions in Mexico.
+
+| Project Overview | Details |
+|---|---|
+| Industry | Financial Services & FinTech |
+| Location | Mexico City, Mexico |
+| Project Type | Independent Consulting |
+| Tools | Microsoft Excel · Google Sheets |
+| Analysis | Audience Segmentation & Descriptive Analytics |
+| Deliverables | Data Visualization & Business Insights |
+
+#### Key Findings
+
+- Identified investors as the largest general visitor category, with 1,708 records.
+- Identified financial services and technology providers as the leading business categories.
+- Identified financial professionals as the largest VIP category.
+- Supported strategic prioritization for future exhibition planning.
+
+**[→ View Full Case Study](https://github.com/briandavidparra/briandavidparra.github.io/tree/main/03-marketing-analytics/money-expo-event-analysis)**
+
+---
+
+### Upcoming Projects
+
+Additional case studies covering marketing strategy, paid media,
+digital analytics, lead generation, and campaign optimization.
+
+| Project | Area of Expertise | Portfolio Evidence |
+|---|---|---|
+| B2B Campaign Strategy & Execution | B2B Marketing | Campaign strategy and execution workflow |
+| B2B Lead Magnet Development | Lead Generation | Technical eBooks and content strategy |
+| MINI Website Optimization | Digital Marketing | Website improvements and landing pages |
+| Service Launch Landing Pages | Conversion Optimization | B2B landing page development |
+| Social Media Performance Analysis | Marketing Analytics | Performance reports and campaign planning |
+| Creative Content & AI Production | Content Marketing | Video concepts and creative development |
+| Paid Media Campaign Optimization | Performance Marketing | Campaign analysis and budget optimization |
+| Digital Measurement & Attribution | Digital Analytics | GA4 and CM360 measurement plans |
+
+---
 
 ## Certifications
 
