@@ -49,17 +49,76 @@ for future financial industry exhibitions in Mexico.
 
 **[→ View Full Case Study](https://github.com/briandavidparra/briandavidparra.github.io/tree/main/03-marketing-analytics/money-expo-event-analysis)**
 
+### 02. Xpertme Analytics — B2B Campaign Strategy & Execution
+
+**B2B Marketing · Lead Generation · Email Marketing · Paid Media**
+
+I developed and executed a multichannel marketing campaign
+for Xpertme and NC Tech to launch an advanced data analytics
+service within the SOLIDWORKS ecosystem.
+
+| Project Overview | Details |
+|---|---|
+| Industry | Industrial Technology & Software |
+| Company | Xpertme & NC Tech |
+| Year | 2025 |
+| Campaign Type | Product Launch & Teaser Campaign |
+| Channels | Email Marketing · LinkedIn · Meta Ads |
+| Tools | Brevo · HubSpot · Wix · Canva · Gemini Pro |
+| Deliverables | Campaign Strategy · eBooks · Website Design · Execution Workflow |
+
+#### Key Results
+
+- Achieved a **35% email open rate**.
+- Increased social media engagement and impressions.
+- Generated registrations from prospects requesting additional information.
+- Developed a lead generation workflow connecting educational content with sales follow-up.
+
+**[→ View Full Case Study](https://github.com/briandavidparra/briandavidparra.github.io/tree/main/04-b2b-marketing/campaign-strategy-execution)**
+
+---
+
+### 03. NC Tech — B2B Lead Generation with Industrial eBooks
+
+**Inbound Marketing · Technical Content · Lead Generation · Content Strategy**
+
+I developed two technical eBooks for NC Tech's industrial
+digitalization campaigns, transforming technical documentation
+and developer training into educational marketing resources
+for industrial decision-makers.
+
+| Project Overview | Details |
+|---|---|
+| Industry | Industrial Technology & Manufacturing |
+| Company | NC Tech |
+| Year | 2025 |
+| Strategy | Inbound Marketing & B2B Lead Generation |
+| Target Audience | Engineers · Plant Directors · Production Managers · Business Owners |
+| Distribution | LinkedIn · Email Marketing · Landing Pages · Contact Forms |
+| Deliverables | Two Technical eBooks |
+
+#### Featured Content
+
+- **Manufacturing Simulation:** Strategic applications of industrial simulation to support profitability and innovation.
+- **Intelligent Industrial Monitoring:** Best practices for operational efficiency and industrial digitalization.
+
+#### Key Results
+
+- Developed and published two specialized technical eBooks.
+- Generated content downloads and qualified leads for the sales team.
+- Translated complex technical concepts into accessible business-oriented content.
+
+**[→ View Full Case Study](https://github.com/briandavidparra/briandavidparra.github.io/tree/main/04-b2b-marketing/lead-magnet-development)**
+
 ---
 
 ### Upcoming Projects
 
-Additional case studies covering marketing strategy, paid media,
-digital analytics, lead generation, and campaign optimization.
+Additional case studies covering digital marketing, website optimization,
+paid media, content strategy, and digital measurement.
 
 | Project | Area of Expertise | Portfolio Evidence |
 |---|---|---|
-| B2B Campaign Strategy & Execution | B2B Marketing | Campaign strategy and execution workflow |
-| B2B Lead Magnet Development | Lead Generation | Technical eBooks and content strategy |
 | MINI Website Optimization | Digital Marketing | Website improvements and landing pages |
 | Service Launch Landing Pages | Conversion Optimization | B2B landing page development |
 | Social Media Performance Analysis | Marketing Analytics | Performance reports and campaign planning |
