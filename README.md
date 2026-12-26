@@ -112,6 +112,46 @@ for industrial decision-makers.
 
 ---
 
+### 04. MINI Mexico & LATAM — Website Optimization
+
+**Website Optimization · Digital Analytics · Content Localization · Lead Generation**
+
+I audited MINI's regional websites and Mexican dealer microsites
+during the introduction of the new electric vehicle lineup.
+I identified technical and content issues and coordinated website
+updates with Capgemini, MINI's regional marketing teams and BBDO.
+
+| Project Overview | Details |
+|---|---|
+| Industry | Automotive |
+| Company | MINI Mexico & LATAM |
+| Year | 2024 |
+| Markets | Mexico & Latin America |
+| Project Type | Website Optimization & Electrification |
+| Partners | Capgemini · BBDO |
+| Tools | Microsoft Excel · PowerPoint · Word |
+| Deliverables | Website Audits · Landing Pages · Content Localization · Technical Change Requests |
+
+#### Key Contributions
+
+- Audited regional websites and Mexican dealer microsites.
+- Coordinated the introduction of new electric vehicle models.
+- Coordinated the development of electrification landing pages.
+- Identified broken links, inactive buttons and outdated content.
+- Coordinated technical specification updates and financing banners.
+- Adapted website content to local market requirements.
+
+#### Performance Indicators
+
+| KPI | Observed Performance |
+|---|---|
+| Bounce Rate | **Below 30%** |
+| Average Session Duration | **3 minutes 15 seconds** |
+
+**[→ View Full Case Study](https://github.com/briandavidparra/briandavidparra.github.io/tree/main/05-website-optimization/mini-mexico-latam)**
+
+---
+
 ### Upcoming Projects
 
 Additional case studies covering digital marketing, website optimization,
@@ -119,7 +159,6 @@ paid media, content strategy, and digital measurement.
 
 | Project | Area of Expertise | Portfolio Evidence |
 |---|---|---|
-| MINI Website Optimization | Digital Marketing | Website improvements and landing pages |
 | Service Launch Landing Pages | Conversion Optimization | B2B landing page development |
 | Social Media Performance Analysis | Marketing Analytics | Performance reports and campaign planning |
 | Creative Content & AI Production | Content Marketing | Video concepts and creative development |
