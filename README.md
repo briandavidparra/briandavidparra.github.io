@@ -152,6 +152,51 @@ updates with Capgemini, MINI's regional marketing teams and BBDO.
 
 ---
 
+### 05. Xpertme Analytics — B2B Landing Page Design & CRM Integration
+
+**Landing Page Development · Conversion Strategy · UX Design · Lead Generation**
+
+I designed and developed a dedicated landing page for the
+Xpertme Analytics launch campaign, enabling industrial buyers
+to explore the service, compare subscription plans and take
+action based on their business needs.
+
+| Project Overview | Details |
+|---|---|
+| Industry | Industrial Technology & Software |
+| Company | Xpertme & NC Tech |
+| Year | 2025 |
+| Project Type | B2B Service Launch Landing Page |
+| Platform | Wix |
+| Design Tools | Canva · Adobe Creative Suite |
+| Integration | Internal CRM |
+| Deliverables | Information Architecture · Copywriting · UI Design · Front-End Development · Lead Capture Forms |
+
+#### Key Contributions
+
+- Planned the information architecture and user journey.
+- Developed the landing page layout and commercial copy.
+- Designed a comparison section featuring four subscription plans.
+- Implemented conversion-focused calls to action.
+- Collaborated on CRM integration to support sales follow-up.
+
+#### Conversion Strategy
+
+| User Intent | Conversion Action |
+|---|---|
+| Explore the service | Request information |
+| Evaluate the solution | Book a free plan demonstration |
+| Subscribe to the service | Purchase a paid plan |
+
+#### Performance Monitoring
+
+Bounce Rate · Unique Visitors · Average Session Duration ·
+Unique Clicks · Conversions
+
+**[→ View Full Case Study](https://github.com/briandavidparra/briandavidparra.github.io/tree/main/05-website-optimization/xpertme-analytics-landing-page)**
+
+---
+
 ### Upcoming Projects
 
 Additional case studies covering digital marketing, website optimization,
@@ -159,7 +204,6 @@ paid media, content strategy, and digital measurement.
 
 | Project | Area of Expertise | Portfolio Evidence |
 |---|---|---|
-| Service Launch Landing Pages | Conversion Optimization | B2B landing page development |
 | Social Media Performance Analysis | Marketing Analytics | Performance reports and campaign planning |
 | Creative Content & AI Production | Content Marketing | Video concepts and creative development |
 | Paid Media Campaign Optimization | Performance Marketing | Campaign analysis and budget optimization |
