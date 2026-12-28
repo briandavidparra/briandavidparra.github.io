@@ -297,15 +297,44 @@ Watch Time · Interactions · ThruPlays · Follower Growth
 
 ---
 
+### 08. Paid Media Campaign Optimization — Budget Allocation
+
+**Performance Marketing · Budget Optimization · Lead Quality · Scenario Analysis**
+
+I developed a simulated B2B campaign analysis to evaluate how budget allocation between Paid Search and Paid Social affects lead quality and acquisition efficiency.
+
+| Project Overview | Details |
+|---|---|
+| Industry | B2B Marketing |
+| Project Type | Performance Marketing Simulation |
+| Channels | Paid Search · Paid Social |
+| Data Source | Synthetic Data |
+| Analysis | Budget Allocation · Cost Efficiency · Lead Qualification |
+| Deliverables | Campaign Comparison · Budget Sensitivity Worksheet |
+
+#### Key Findings
+
+- Identified a **25% lower cost per qualified lead** in Paid Search despite a higher initial CPL.
+- Evaluated a proposed reallocation of **5% of the total advertising budget**.
+- Compared four investment scenarios to assess changes in acquisition efficiency.
+- Calculated the break-even point for incremental advertising spend.
+
+#### Performance Indicators
+
+Cost per Lead · Cost per Qualified Lead · Lead Qualification Rate · Conversion Volume
+
+*This portfolio exercise uses synthetic data to demonstrate campaign optimization and budget allocation methodology.*
+
+**[→ View Full Case Study](https://github.com/briandavidparra/briandavidparra.github.io/tree/main/07-performance-marketing/paid-media-optimization)**
+
+---
+
 ### Upcoming Projects
 
-Additional case studies focused on paid media
-optimization, advertising efficiency and digital
-measurement.
+Additional case studies focused on digital measurement, conversion tracking and marketing attribution.
 
 | Project | Area of Expertise | Portfolio Evidence |
 |---|---|---|
-| Paid Media Campaign Optimization | Performance Marketing | Campaign analysis and budget optimization |
 | Digital Measurement & Attribution | Digital Analytics | GA4 and CM360 measurement plans |
 
 ---
