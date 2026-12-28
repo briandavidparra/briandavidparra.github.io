@@ -254,14 +254,57 @@ campaign adjustments and resource allocation.
 
 ---
 
+### 07. NC Tech — Creative Strategy & AI-Assisted Video Production
+
+**Creative Strategy · Video Marketing · Generative AI · Social Media Analytics**
+
+I developed three organic video concepts for NC Tech,
+using artificial intelligence to explore creative
+directions and translate industrial technology topics
+into engaging social media content.
+
+| Project Overview | Details |
+|---|---|
+| Industry | Industrial Technology & Manufacturing |
+| Company | NC Tech |
+| Project Type | Organic Social Media Content |
+| Target Audience | Engineers · Industrial Designers · Plant Managers · Business Owners · Engineering Students |
+| AI Tools | ChatGPT · Gemini · Nano Banana · Veo |
+| Creative Tools | Canva · Camtasia · Adobe Premiere Pro · After Effects |
+| Deliverables | Creative Briefs · Scripts · Storyboards · Video Concepts |
+
+#### Featured Creative Concepts
+
+- **AI-Assisted Storytelling:** Illustrating industrial digitalization through historical scenarios.
+- **Brand Humanization:** Introducing the people behind NC Tech through entertaining video content.
+- **From CAD to Reality:** Demonstrating how digital designs become physical products.
+
+#### Key Contributions
+
+- Developed creative concepts and content proposals.
+- Created AI prompts to accelerate creative exploration.
+- Researched technical topics and developed scripts.
+- Designed storyboards and prepared production briefs.
+- Coordinated creative requests with the production team.
+- Published organic content and monitored performance.
+
+#### Performance Monitoring
+
+Video Views · Reach · Engagement · Audience Retention ·
+Watch Time · Interactions · ThruPlays · Follower Growth
+
+**[→ View Full Case Study](https://github.com/briandavidparra/briandavidparra.github.io/tree/main/06-creative-marketing/ai-content-production)**
+
+---
+
 ### Upcoming Projects
 
-Additional case studies covering creative production,
-paid media optimization and digital measurement.
+Additional case studies focused on paid media
+optimization, advertising efficiency and digital
+measurement.
 
 | Project | Area of Expertise | Portfolio Evidence |
 |---|---|---|
-| Creative Content & AI Production | Content Marketing | Video concepts and creative development |
 | Paid Media Campaign Optimization | Performance Marketing | Campaign analysis and budget optimization |
 | Digital Measurement & Attribution | Digital Analytics | GA4 and CM360 measurement plans |
 
