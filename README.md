@@ -197,14 +197,70 @@ Unique Clicks · Conversions
 
 ---
 
+### 06. Paid Media Performance Analysis & Executive Reporting
+
+**Performance Marketing · Marketing Analytics · Data Visualization · Campaign Optimization**
+
+I developed weekly paid media performance reports for regional
+marketing teams and senior leadership, combining historical
+benchmarks, advertising platform data and campaign performance
+metrics to identify optimization opportunities.
+
+| Project Overview | Details |
+|---|---|
+| Project Type | Paid Media Performance Analysis |
+| Business Scope | Regional Marketing Operations |
+| Reporting Frequency | Weekly |
+| Tools | Qlik · Microsoft Excel · PowerPoint |
+| Data Sources | Advertising Platforms · Business Intelligence Exports |
+| Analysis | Campaign Performance · Historical Benchmarking · Cost Efficiency |
+| Deliverables | Performance Reports · Campaign Trackers · Executive Presentations |
+| Data Privacy | Synthetic Dataset · Anonymized Case Study |
+
+#### Key Contributions
+
+- Collected and consolidated advertising performance data.
+- Developed campaign tracking spreadsheets.
+- Compared campaign performance against historical benchmarks.
+- Identified underperforming campaigns and optimization opportunities.
+- Presented weekly findings to regional leadership teams.
+- Supported data-driven campaign and website optimization decisions.
+
+#### Performance Monitoring
+
+I monitored website engagement and conversion performance
+to identify opportunities for improving the user journey
+and supporting lead generation.
+
+| Category | Metrics |
+|---|---|
+| User Engagement | Bounce Rate · Engagement Rate |
+| Website Traffic | Unique Visitors · Pages per Session |
+| User Behavior | Average Session Duration · Unique Clicks |
+| Conversion Performance | Conversion Rate · Cost per Acquisition |
+
+#### Analytical Approach
+
+The analysis focused on identifying performance gaps,
+evaluating cost efficiency and supporting decisions about
+campaign adjustments and resource allocation.
+
+> **Confidentiality Notice:** This case study reflects my
+> professional experience and analytical methodology.
+> All numerical examples use synthetic data to protect
+> confidential business information.
+
+**[→ View Full Case Study](https://github.com/briandavidparra/briandavidparra.github.io/tree/main/03-marketing-analytics/paid-media-reporting)**
+
+---
+
 ### Upcoming Projects
 
-Additional case studies covering digital marketing, website optimization,
-paid media, content strategy, and digital measurement.
+Additional case studies covering creative production,
+paid media optimization and digital measurement.
 
 | Project | Area of Expertise | Portfolio Evidence |
 |---|---|---|
-| Social Media Performance Analysis | Marketing Analytics | Performance reports and campaign planning |
 | Creative Content & AI Production | Content Marketing | Video concepts and creative development |
 | Paid Media Campaign Optimization | Performance Marketing | Campaign analysis and budget optimization |
 | Digital Measurement & Attribution | Digital Analytics | GA4 and CM360 measurement plans |
@@ -245,7 +301,7 @@ I used automation and campaign analysis to support lead generation for industria
 ### Digital Marketing Specialist · MINI Mexico & LATAM
 *Oct 2023 – Dec 2024*
 
-I managed paid media campaigns, monitored CPL and ROAS, and analyzed conversion rates. I also reviewed website functionality and content accuracy across Latin American markets.
+I managed paid media campaigns across Mexico and Latin America, monitoring CPL, ROAS and conversion rates. I used Qlik and Excel to analyze campaign performance, present weekly insights to regional leadership and coordinate website optimization initiatives.
 
 ### Social Media Manager · E-commerce Shop
 *Nov 2021 – Nov 2022*
@@ -259,12 +315,17 @@ I used market research to target search and social campaigns that helped shorten
 
 ## Tools
 
-| Area | Platforms and tools |
-| --- | --- |
-| Paid search and social | Google Ads, Microsoft Ads, Meta Ads Manager, LinkedIn Ads, TikTok Ads |
-| Digital measurement | Google Analytics 4, Campaign Manager 360 (certified), Floodlight fundamentals |
-| Data analysis and visualization | SQL, Looker Studio, Power BI |
-| CRM and marketing automation | HubSpot, Brevo |
+| Area | Platforms and Tools |
+|---|---|
+| Paid Media | Google Ads, Microsoft Ads, Meta Ads Manager, LinkedIn Ads, TikTok Ads |
+| Digital Measurement | Google Analytics 4, Campaign Manager 360, Floodlight fundamentals |
+| Business Intelligence | Qlik, Looker Studio, Power BI |
+| Data Analysis | SQL, Microsoft Excel, Google Sheets |
+| CRM & Marketing Automation | HubSpot, Brevo |
+| Website Development | Wix |
+| Design & Creative Production | Canva, Adobe design tools |
+| AI-Assisted Marketing | Gemini Pro |
+| Executive Reporting | Microsoft PowerPoint, Microsoft Word |
 
 ## Education
 
